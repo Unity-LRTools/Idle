@@ -1,0 +1,20 @@
+{
+  "name": "com.lrtools.smith.idle",
+  "version": "1.0.0",
+  "displayName": "Smith-Idle",
+  "description": "Lightweight idle/offline progression system for Unity. Persist timed events across sessions using PlayerPrefs and dispatch them automatically on game startup or at runtime.",
+  "unity": "6000.0",
+  "licensesUrl": "https://opensource.org/license/mit",
+  "dependencies": {},
+  "keywords": [
+    "LRTools",
+    "rpg",
+    "Smith",
+    "Idle",
+    "offline"
+  ],
+  "author": {
+    "name": "Lucas Rossignol",
+    "email": "pro.lucasrossignol@gmail.com"
+  }
+}
